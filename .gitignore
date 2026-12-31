@@ -6,7 +6,7 @@
 # Dependency Node.js
 node_modules/
 
-# Dependency PHP / Laravel
+# Dependency PHP / Laravel  
 /vendor/
 
 # File sementara
@@ -18,3 +18,7 @@ node_modules/
 
 # Konfigurasi editor
 .vscode/
+
+#konfig sesuai modul
+dist/
+.DS_Store
