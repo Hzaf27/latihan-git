@@ -1,0 +1,20 @@
+# Environment dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Dependency Node.js
+node_modules/
+
+# Dependency PHP / Laravel
+/vendor/
+
+# File sementara
+*.log
+*.tmp
+
+# Cache
+.cache/
+
+# Konfigurasi editor
+.vscode/
